@@ -31,7 +31,7 @@ class Token:
         self.value = value
         self.pos = pos
     def __repr__(self):
-        return f"Token({self.type}, {self.value!r})"
+        return f"Token({self.type}, {self.value!r}, {self.pos})"
 
 def tokenize(code: str) -> List[Token]:
     tokens = []
@@ -252,3 +252,4 @@ if __name__ == "__main__":
     ast = parser.parse()
     print()
     ast.debug()
+
